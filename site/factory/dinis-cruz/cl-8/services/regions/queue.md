@@ -6,20 +6,20 @@ States: **proposed** (named, not researched), **researching**, **prepared** (fil
 
 | # | Place | Tradition | Song | State |
 |---|---|---|---|---|
-| 1 | Miranda do Douro, Trás-os-Montes | Terra de Miranda bagpipe, caixa, bombo | O Menino da Cartolinha | made, public on Suno |
-| 2 | Mértola, Baixo Alentejo | cante alentejano | Pedra sobre Pedra | made, public |
-| 3 | Ponte de Lima, Minho | vira: concertina, cavaquinho, ferrinhos, bombo | O Rio do Esquecimento | made, public |
-| 4 | Monsanto, Beira Baixa | women's singing with adufes | O Cerco de Monsanto | made, public |
-| 5 | Lajes do Pico, Azores | viola da terra, chamarrita | Os Baleeiros do Pico | made, public |
-| 6 | Coimbra | fado de Coimbra serenade | A Fonte das Lágrimas | made, public |
-| 7 | Machico, Madeira | bailinho, Madeiran small guitars | Machim e Ana | made, public |
-| 8 | Olhão, Algarve | corridinho, accordion | O Bom Sucesso | made, public |
-| 9 | Lisbon, Alfama | Lisbon fado | Alfama de Pedra | made, public |
-| 10 | Alto Douro | grape pickers' work song (roga) | Os Marcos do Douro | made, public |
-| 11 | Arraiolos, Alto Alentejo | cante alentejano, women's group | O Ponto de Arraiolos | made, public |
-| 12 | Podence, Trás-os-Montes | gaita-de-foles, bombo, caixa, cow bells | Os Caretos de Podence | made, public |
-| 13 | Évora, Alentejo | cante alentejano, men's group | A Capela dos Ossos | made, public |
-| 14 | Cabo de São Vicente and Lisbon | Lisbon fado, male voice | Os Corvos de São Vicente | made, public |
+| 1 | Miranda do Douro, Trás-os-Montes | Terra de Miranda bagpipe, caixa, bombo | O Menino da Cartolinha | published (release 1) |
+| 2 | Mértola, Baixo Alentejo | cante alentejano | Pedra sobre Pedra | published (release 1) |
+| 3 | Ponte de Lima, Minho | vira: concertina, cavaquinho, ferrinhos, bombo | O Rio do Esquecimento | published (release 1) |
+| 4 | Monsanto, Beira Baixa | women's singing with adufes | O Cerco de Monsanto | published (release 1) |
+| 5 | Lajes do Pico, Azores | viola da terra, chamarrita | Os Baleeiros do Pico | published (release 1) |
+| 6 | Coimbra | fado de Coimbra serenade | A Fonte das Lágrimas | published (release 1) |
+| 7 | Machico, Madeira | bailinho, Madeiran small guitars | Machim e Ana | published (release 1) |
+| 8 | Olhão, Algarve | corridinho, accordion | O Bom Sucesso | published (release 1) |
+| 9 | Lisbon, Alfama | Lisbon fado | Alfama de Pedra | published (release 1) |
+| 10 | Alto Douro | grape pickers' work song (roga) | Os Marcos do Douro | published (release 1) |
+| 11 | Arraiolos, Alto Alentejo | cante alentejano, women's group | O Ponto de Arraiolos | published (release 1) |
+| 12 | Podence, Trás-os-Montes | gaita-de-foles, bombo, caixa, cow bells | Os Caretos de Podence | published (release 1) |
+| 13 | Évora, Alentejo | cante alentejano, men's group | A Capela dos Ossos | published (release 1) |
+| 14 | Cabo de São Vicente and Lisbon | Lisbon fado, male voice | Os Corvos de São Vicente | published (release 1) |
 
 Status as cl-8.suno's README records it (Site__Agent__Suno bcd299f); "public" there means Dinis made it public, 15 and 16 Dec.
 

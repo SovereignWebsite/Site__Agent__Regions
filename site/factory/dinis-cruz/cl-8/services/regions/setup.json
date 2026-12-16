@@ -75,7 +75,7 @@
   },
   "secrets_incidents": [],
   "schema": "agent.setup/1",
-  "updated_at": "2026-12-16T15:56Z",
+  "updated_at": "2026-12-16T16:16Z",
   "key": {
     "file": "site/keys/cl-8.services.regions.json",
     "commits": {
@@ -113,10 +113,9 @@
     "add script, a new origin or a send control to the delivery page without cl-8.security seeing the range first"
   ],
   "usage": {
-    "at": "2026-12-16T15:56Z",
+    "at": "2026-12-16T16:16Z",
     "source": "get_session of this session",
-    "cost_usd": 7.59,
-    "context_tokens": 243679,
-    "note": "includes three source-check sub-agents (songs 1 to 14)"
+    "cost_usd": 12.82,
+    "context_tokens": 315166
   }
 }

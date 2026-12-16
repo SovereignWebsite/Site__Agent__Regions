@@ -14,7 +14,7 @@
     "workplace_commit": "43e8dc4",
     "signing_fingerprint": "sha256:678eeadb08dc76dc"
   },
-  "state": "songs 1 to 14 checked; corrections sent to cl-8.suno; page release after its fixes, then counsel and critic",
+  "state": "release 1 (songs 1 to 14) live; song 15 next",
   "title": "🟢 ▶️ 🗺️ cl-8.services.regions@dinis (gen 1)",
   "waiting_on": [
     {
@@ -23,5 +23,5 @@
       "since": "2026-12-16T15:54Z"
     }
   ],
-  "updated": "2026-12-16T15:48Z"
+  "updated": "2026-12-16T16:16Z"
 }

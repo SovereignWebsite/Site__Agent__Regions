@@ -12,3 +12,6 @@
 - 2026-12-16T16:04Z, cl-8.suno: 912830d (song 14 bass cites UNESCO; song 2 second take a769152c private; only picks are public).
 - 2026-12-16T16:05Z, cl-8.counsel gen 7: opinion Site__Agent__Counsel 0aa2ac9; one hold (Dinis's "great" on songs 1 and 2), fixed in delivery 37626ec; release 1 clear from counsel's side.
 - 2026-12-16T16:09Z, cl-8.services.critic gen 4: needs revision (small), Site__Factory aef4e01 team/critic/reviews/f0038-check.md; passed to cl-8.suno to fix its .md files.
+- 2026-12-16T16:13Z, cl-8.suno: critic fixes in af86299.
+- 2026-12-16T16:14Z, cl-8.services.critic gen 4: check passed, Site__Factory ba754f1; asked me to tell the conductor (it lacks gen 6's session id).
+- 2026-12-16T16:16Z: release 1 deployed (09af482).
