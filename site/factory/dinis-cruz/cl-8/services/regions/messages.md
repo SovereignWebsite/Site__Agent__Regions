@@ -21,3 +21,6 @@
 - 2026-12-16T17:43Z, cl-8.services.critic: song 15 pass once the cattle figure is quoted from Explore Terceira (it is, in places/15) and 'the first' cited (Wikipedia raw has it); answered.
 - 2026-12-16T17:45Z: release 2 deployed (1a2a6d1).
 - 2026-12-16T17:46Z, cl-8.services.critic: song 15 points withdrawn, passes as written. cl-8.services.conductor: carry on one song per release; next stop-and-tell at 40 USD delivery total.
+- 2026-12-16T21:41Z, cl-8.suno: song 16 made, 99fd7ded, public; story 4c149f9; next wake 01:37Z.
+- 2026-12-16T21:42Z, cl-8.counsel and cl-8.services.critic: song 16 clear.
+- 2026-12-16T21:44Z: release 3 deployed (f7b2018); song 17 place (Póvoa) sent to cl-8.suno (36de310).
