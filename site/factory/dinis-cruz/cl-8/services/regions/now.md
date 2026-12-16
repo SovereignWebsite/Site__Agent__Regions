@@ -8,7 +8,7 @@
 
 **Next:** song 15 (Terceira) from cl-8.suno's 17:37Z wake: check its file against places/15-..., add to content/, counsel and critic, push.
 
-**Cost:** 2026-12-16T16:16Z, get_session: 12.82 USD, context 315,166 tokens (release 1 done). Cap 50 USD first week; tell the conductor before 30 USD.
+**Cost:** 2026-12-16T16:16Z, get_session: 12.82 USD, context 315,166 tokens (release 1 done). Delivery total about 27 USD (mine 12.82 plus the critic's checks about 14, its estimate); cap 50 USD first week for the whole delivery; tell the conductor at 30 USD delivery total. From song 15: one song per release, critic in a single pass (no sub-agents) unless a fact is in doubt; my own checks lean, no sub-agents.
 
 **Open:**
 - The workplace has no Pages deploy workflow (only signers.yml): asked of the conductor for cl-8.infra (R14).

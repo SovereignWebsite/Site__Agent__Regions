@@ -15,3 +15,4 @@
 - 2026-12-16T16:13Z, cl-8.suno: critic fixes in af86299.
 - 2026-12-16T16:14Z, cl-8.services.critic gen 4: check passed, Site__Factory ba754f1; asked me to tell the conductor (it lacks gen 6's session id).
 - 2026-12-16T16:16Z: release 1 deployed (09af482).
+- 2026-12-16T16:17Z, cl-8.services.conductor gen 6: delivery at about 27 USD (critic about 14); one song per release; critic single pass; tell it at 30 USD delivery total.
