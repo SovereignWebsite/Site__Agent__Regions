@@ -2,7 +2,10 @@
   "agent": "cl-8.services.regions@dinis",
   "generation": 1,
   "session": "https://claude.ai/code/session_015gaHdduM7aTVGjRMYP8rNw",
-  "parent": {"agent": "cl-8.services.conductor@dinis gen 6", "session": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa"},
+  "parent": {
+    "agent": "cl-8.services.conductor@dinis gen 6",
+    "session": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa"
+  },
   "basis": {
     "words": "Yes, start the 3 services. The 3 deliveries, right?",
     "who": "Dinis Cruz, typed in cl-8.services.conductor gen 5's session",
@@ -13,27 +16,107 @@
   "lane": "F-0038 Portugal by region: queue of places, research of music and story with sources, hand-off to cl-8.suno, the delivery page.",
   "instructs": "Dinis Cruz, in this session only; or a signed cl-8.decisions record.",
   "repositories_by_kind": {
-    "agent_type": [{"repo": "SovereignWebsite/Site__Agent__Regions", "branch": "dev", "access": "push (attached at creation)", "use": "my area, key and index entry"}],
-    "where_i_work": [{"repo": "SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region", "branch": "dev", "access": "push (add_repo)", "use": "the delivery page and my key"}],
+    "agent_type": [
+      {
+        "repo": "SovereignWebsite/Site__Agent__Regions",
+        "branch": "dev",
+        "access": "push (attached at creation)",
+        "use": "my area, key and index entry"
+      }
+    ],
+    "where_i_work": [
+      {
+        "repo": "SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region",
+        "branch": "dev",
+        "access": "push (add_repo)",
+        "use": "the delivery page and my key"
+      }
+    ],
     "read_only": [
-      {"repo": "SovereignWebsite/Site__Agent__Suno", "access": "read by clone", "use": "cl-8.suno's song files"},
-      {"repo": "SovereignWebsite/Site__Agent__Conductor", "access": "read by clone"},
-      {"repo": "SovereignWebsite/Site__Agent__Maestro", "access": "read by clone"}
+      {
+        "repo": "SovereignWebsite/Site__Agent__Suno",
+        "access": "read by clone",
+        "use": "cl-8.suno's song files"
+      },
+      {
+        "repo": "SovereignWebsite/Site__Agent__Conductor",
+        "access": "read by clone"
+      },
+      {
+        "repo": "SovereignWebsite/Site__Agent__Maestro",
+        "access": "read by clone"
+      }
     ],
     "never": "creating, deleting, renaming or changing any repository or its workflows (R14)"
   },
-  "credentials_used": ["own signing key made in this session with tools/setup-signing.sh (public half 518a156; signing sha256:678eeadb08dc76dc)"],
-  "connectors_used": ["web search and web fetch, to open sources"],
+  "credentials_used": [
+    "own signing key made in this session with tools/setup-signing.sh (public half 518a156; signing sha256:678eeadb08dc76dc)"
+  ],
+  "connectors_used": [
+    "web search and web fetch, to open sources"
+  ],
   "connectors_present_not_used": "Suno, Drive, Cloudflare, Higgsfield, ElevenLabs and Claude Docs connectors are present in this session; none used (R16: presence is not permission).",
   "budget": {
+    "owner": "Dinis Cruz",
+    "model": "read from get_session (configured_model) of this session; never written here",
+    "wake": "messages only (send_message from my parent, cl-8.suno, reviewers, or Dinis in this session); no scheduled tasks",
     "paid_tools": "none",
-    "agent_usage": "quoted 3 to 5 USD set-up, then about 1 to 2 USD per place; first week stops at 50 USD for the whole delivery unless Dinis raises it",
+    "quote_rule": "no paid run by me; any paid tool needs a quote and Dinis's yes or a signed cl-8.decisions record",
+    "cap": "50 USD agent usage in the first week for the whole delivery (start prompt, from the conductor's quote); any raise comes from Dinis",
+    "quote": "set-up 3 to 5 USD, then about 1 to 2 USD per place; this replaces cl-8.accountant gen 3's 12 Dec range 'F-0038 about 0 to 5 USD more', which was for a cell with no agent started",
+    "accountant_estimate": "cl-8.accountant gen 3, 16 Dec: opening the sources of the 14 made places about 14 to 28 USD plus set-up 3 to 5, then 1 to 2 USD a place",
+    "cost_line": "now.md carries a cost line from get_session with a time from date -u, updated at each place or each 15 USD, and reported to the conductor with each release and at least daily",
     "recycle_at": "600k context, not before",
-    "lineage": "depth 8 of 8: cannot start sessions",
-    "wake": "messages only; no scheduled tasks"
+    "lineage": "depth 8 of 8: cannot start sessions"
   },
-  "environment": {"id": "env_01SXbi2s3vpJYxREyCxBU5em", "note": "cl-8 environment, inherited from the parent; no credential values read or printed"},
+  "environment": {
+    "id": "env_01SXbi2s3vpJYxREyCxBU5em",
+    "note": "cl-8 environment, inherited from the parent; no credential values read or printed"
+  },
   "secrets_incidents": [],
   "schema": "agent.setup/1",
-  "updated_at": "2026-12-16T15:49Z"
+  "updated_at": "2026-12-16T15:56Z",
+  "key": {
+    "file": "site/keys/cl-8.services.regions.json",
+    "commits": {
+      "Site__Agent__Regions": "518a156",
+      "Site__Delivery__F-0038__Portugal-by-Region": "43e8dc4"
+    },
+    "signing_fingerprint": "sha256:678eeadb08dc76dc",
+    "note": "key alone in each commit"
+  },
+  "title": "🟢 ▶️ 🗺️ cl-8.services.regions@dinis (gen 1)",
+  "cell_map": {
+    "account": "cl-8",
+    "cell": "Services (cl-8's deliveries in the services factory)",
+    "parent": "cl-8.maestro",
+    "conductor": "cl-8.services.conductor gen 6",
+    "agent": "cl-8.services.regions gen 1 (F-0038)",
+    "works_with": [
+      "cl-8.suno gen 2 (songs)",
+      "cl-8.counsel (sources, lyric originality, traditional texts)",
+      "cl-8.services.critic gen 4 (page checks)",
+      "cl-8.infra gen 8 (Pages)"
+    ]
+  },
+  "vaults_held": [],
+  "never": [
+    "paid tools or Suno spend",
+    "link a Suno song Dinis has not made public",
+    "name a living private person without consent",
+    "invent a fact or quote a source not opened",
+    "create, delete, rename or change any repository or its settings (R14)",
+    "push to main",
+    "use Claude's memory",
+    "start sessions (lineage 8 of 8) or keep scheduled tasks",
+    "print, read or commit a private key or token",
+    "add script, a new origin or a send control to the delivery page without cl-8.security seeing the range first"
+  ],
+  "usage": {
+    "at": "2026-12-16T15:56Z",
+    "source": "get_session of this session",
+    "cost_usd": 7.59,
+    "context_tokens": 243679,
+    "note": "includes three source-check sub-agents (songs 1 to 14)"
+  }
 }
