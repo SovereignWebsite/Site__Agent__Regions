@@ -35,3 +35,4 @@ Status as cl-8.suno's README records it (Site__Agent__Suno bcd299f); "public" th
 | Aveiro | Beira Litoral | ria and moliceiro songs; marchas | proposed |
 | Serra da Estrela | Beira Alta | shepherds' songs | proposed |
 | Porto Santo | Madeira | island songs, rajão and braguinha | proposed |
+| Castro Verde (Campo Branco) | Baixo Alentejo | cante ao baldão, viola campaniça | prepared (places/18-castro-verde-a-pedra-de-espanca.md) for song 18 |
