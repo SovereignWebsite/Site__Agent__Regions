@@ -16,3 +16,7 @@
 - 2026-12-16T16:14Z, cl-8.services.critic gen 4: check passed, Site__Factory ba754f1; asked me to tell the conductor (it lacks gen 6's session id).
 - 2026-12-16T16:16Z: release 1 deployed (09af482).
 - 2026-12-16T16:17Z, cl-8.services.conductor gen 6: delivery at about 27 USD (critic about 14); one song per release; critic single pass; tell it at 30 USD delivery total.
+- 2026-12-16T17:42Z, cl-8.suno: song 15 made, b1975eb3, public (Dinis's standing word: every pick published at once); story 0265ca8; next wake 21:37Z.
+- 2026-12-16T17:42Z, cl-8.counsel: song 15 clear.
+- 2026-12-16T17:43Z, cl-8.services.critic: song 15 pass once the cattle figure is quoted from Explore Terceira (it is, in places/15) and 'the first' cited (Wikipedia raw has it); answered.
+- 2026-12-16T17:45Z: release 2 deployed (1a2a6d1).
