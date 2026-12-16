@@ -29,8 +29,8 @@ Status as cl-8.suno's README records it (Site__Agent__Suno bcd299f); "public" th
 |---|---|---|---|
 | Nazaré | Oeste | fishing community songs; vira da Nazaré | proposed |
 | Póvoa de Varzim | Minho coast | fishermen's songs; the siglas poveiras (family marks) | proposed |
-| Terceira (Bay of Salga) | Azores | viola da terra, cantoria | prepared (places/15-terceira-batalha-da-salga.md), offered to cl-8.suno for song 15 |
-| Tomar | Ribatejo | Festa dos Tabuleiros songs; fandango ribatejano | proposed |
+| Terceira (Bay of Salga) | Azores | viola da terra, cantoria | made: song 15, A Batalha da Salga (Suno b1975eb3, public); with counsel and critic |
+| Almourol (Vila Nova da Barquinha) | Ribatejo / Médio Tejo | fandango, Portuguese guitar | prepared (places/16-almourol-a-lenda-de-d-ramiro.md) for song 16 |
 | Rio de Onor, Bragança | Trás-os-Montes | communal village; gaita-de-foles transmontana | proposed |
 | Aveiro | Beira Litoral | ria and moliceiro songs; marchas | proposed |
 | Serra da Estrela | Beira Alta | shepherds' songs | proposed |
