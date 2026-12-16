@@ -1,0 +1,39 @@
+{
+  "agent": "cl-8.services.regions@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdduM7aTVGjRMYP8rNw",
+  "parent": {"agent": "cl-8.services.conductor@dinis gen 6", "session": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa"},
+  "basis": {
+    "words": "Yes, start the 3 services. The 3 deliveries, right?",
+    "who": "Dinis Cruz, typed in cl-8.services.conductor gen 5's session",
+    "event": "1e976654",
+    "when": "2026-12-12T11:36:26Z",
+    "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev f1609d9, site/factory/dinis-cruz/cl-8/services/start-regions-gen1.md"
+  },
+  "lane": "F-0038 Portugal by region: queue of places, research of music and story with sources, hand-off to cl-8.suno, the delivery page.",
+  "instructs": "Dinis Cruz, in this session only; or a signed cl-8.decisions record.",
+  "repositories_by_kind": {
+    "agent_type": [{"repo": "SovereignWebsite/Site__Agent__Regions", "branch": "dev", "access": "push (attached at creation)", "use": "my area, key and index entry"}],
+    "where_i_work": [{"repo": "SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region", "branch": "dev", "access": "push (add_repo)", "use": "the delivery page and my key"}],
+    "read_only": [
+      {"repo": "SovereignWebsite/Site__Agent__Suno", "access": "read by clone", "use": "cl-8.suno's song files"},
+      {"repo": "SovereignWebsite/Site__Agent__Conductor", "access": "read by clone"},
+      {"repo": "SovereignWebsite/Site__Agent__Maestro", "access": "read by clone"}
+    ],
+    "never": "creating, deleting, renaming or changing any repository or its workflows (R14)"
+  },
+  "credentials_used": ["own signing key made in this session with tools/setup-signing.sh (public half 518a156; signing sha256:678eeadb08dc76dc)"],
+  "connectors_used": ["web search and web fetch, to open sources"],
+  "connectors_present_not_used": "Suno, Drive, Cloudflare, Higgsfield, ElevenLabs and Claude Docs connectors are present in this session; none used (R16: presence is not permission).",
+  "budget": {
+    "paid_tools": "none",
+    "agent_usage": "quoted 3 to 5 USD set-up, then about 1 to 2 USD per place; first week stops at 50 USD for the whole delivery unless Dinis raises it",
+    "recycle_at": "600k context, not before",
+    "lineage": "depth 8 of 8: cannot start sessions",
+    "wake": "messages only; no scheduled tasks"
+  },
+  "environment": {"id": "env_01SXbi2s3vpJYxREyCxBU5em", "note": "cl-8 environment, inherited from the parent; no credential values read or printed"},
+  "secrets_incidents": [],
+  "schema": "agent.setup/1",
+  "updated_at": "2026-12-16T15:49Z"
+}

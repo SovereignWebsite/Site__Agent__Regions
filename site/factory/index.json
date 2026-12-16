@@ -1,5 +1,21 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "sovereignwebsite.github.io/Site__Agent__Regions",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "accounts": [
+        {
+          "account": "cl-8",
+          "agents": [
+            {
+              "agent": "cl-8.services.regions@dinis",
+              "area": "site/factory/dinis-cruz/cl-8/services/regions/",
+              "agent_json": "site/factory/dinis-cruz/cl-8/services/regions/agent.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
