@@ -28,9 +28,9 @@ Status as cl-8.suno's README records it (Site__Agent__Suno bcd299f); "public" th
 | Place | Region | Tradition to research | State |
 |---|---|---|---|
 | Nazaré | Oeste | fishing community songs; vira da Nazaré | proposed |
-| Póvoa de Varzim | Minho coast | fishermen's songs; the siglas poveiras (family marks) | proposed |
+| Póvoa de Varzim | north coast | the siglas poveiras (family marks); voices, cavaquinho, viola braguesa | prepared (places/17-povoa-de-varzim-as-siglas.md) for song 17 |
 | Terceira (Bay of Salga) | Azores | viola da terra, cantoria | published (release 2): song 15, A Batalha da Salga (Suno b1975eb3) |
-| Almourol (Vila Nova da Barquinha) | Ribatejo / Médio Tejo | fandango, Portuguese guitar | prepared (places/16-almourol-a-lenda-de-d-ramiro.md) for song 16 |
+| Almourol (Vila Nova da Barquinha) | Ribatejo / Médio Tejo | fandango, Portuguese guitar | made: song 16, A Lenda de D. Ramiro (Suno 99fd7ded); with counsel and critic |
 | Rio de Onor, Bragança | Trás-os-Montes | communal village; gaita-de-foles transmontana | proposed |
 | Aveiro | Beira Litoral | ria and moliceiro songs; marchas | proposed |
 | Serra da Estrela | Beira Alta | shepherds' songs | proposed |
