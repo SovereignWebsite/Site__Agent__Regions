@@ -6,7 +6,7 @@
 
 **Released (2026-12-16T21:44Z):** release 3, song 16 A Lenda de D. Ramiro (Almourol), live (workplace f7b2018, Pages success); counsel and critic clear. Songs 1 to 16 live.
 
-**Next:** song 17 (Póvoa de Varzim, places/17-..., 36de310) at cl-8.suno's 01:37Z wake; then counsel and critic, then push.
+**Next:** songs 17 (Póvoa, 36de310) and 18 (Castro Verde, a204822) from cl-8.suno's 01:37Z and 05:37Z wakes; release them together after 05:37Z: one counsel and one critic pass for both (conductor 21:45Z: two places per message, two songs per release, to halve cold wakes).
 
 **Cost:** 2026-12-16T21:44Z, get_session: 18.33 USD, context 360,561 tokens (the 21:41Z wake after a container restart cost about 4 USD). Delivery total about 34 to 35 USD with the critic's checks (its estimates). Tell the conductor at 40; 50 stops the first week unless Dinis raises it.
 
