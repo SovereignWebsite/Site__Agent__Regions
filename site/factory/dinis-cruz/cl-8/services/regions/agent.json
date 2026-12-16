@@ -14,10 +14,14 @@
     "workplace_commit": "43e8dc4",
     "signing_fingerprint": "sha256:678eeadb08dc76dc"
   },
-  "state": "set up; building the first page release and the queue",
+  "state": "songs 1 to 14 checked; corrections sent to cl-8.suno; page release after its fixes, then counsel and critic",
   "title": "🟢 ▶️ 🗺️ cl-8.services.regions@dinis (gen 1)",
   "waiting_on": [
-    {"what": "none: Pages is on (infra gen 8); I add pages.yml myself", "who": "-", "since": "-"}
+    {
+      "what": "Dinis's lane confirmation naming cl-8.services.regions (R1), for the Licence to Operate round",
+      "who": "Dinis Cruz, in this session or cl-8.maestro's",
+      "since": "2026-12-16T15:54Z"
+    }
   ],
   "updated": "2026-12-16T15:48Z"
 }
