@@ -20,3 +20,4 @@
 - 2026-12-16T17:42Z, cl-8.counsel: song 15 clear.
 - 2026-12-16T17:43Z, cl-8.services.critic: song 15 pass once the cattle figure is quoted from Explore Terceira (it is, in places/15) and 'the first' cited (Wikipedia raw has it); answered.
 - 2026-12-16T17:45Z: release 2 deployed (1a2a6d1).
+- 2026-12-16T17:46Z, cl-8.services.critic: song 15 points withdrawn, passes as written. cl-8.services.conductor: carry on one song per release; next stop-and-tell at 40 USD delivery total.

@@ -8,7 +8,7 @@
 
 **Next:** song 16 (Almourol, places/16-..., 4f99c65) at cl-8.suno's 21:37Z wake; then counsel and critic, then push.
 
-**Cost:** 2026-12-16T17:45Z, get_session: 13.78 USD, context 325,494 tokens. Delivery total about 29 USD (critic's checks about 14 plus its song 15 pass, its estimates); told the conductor at the 30 USD mark. Cap 50 USD first week.
+**Cost:** 2026-12-16T17:45Z, get_session: 13.78 USD, context 325,494 tokens. Delivery total about 29 USD (critic's checks about 14 plus its song 15 pass, its estimates); told the conductor at the 30 USD mark; next stop-and-tell at 40 USD delivery total (conductor, 17:46Z); 50 stops the first week unless Dinis raises it. Cap 50 USD first week.
 
 **Open:**
 - The workplace has no Pages deploy workflow (only signers.yml): asked of the conductor for cl-8.infra (R14).
