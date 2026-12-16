@@ -17,7 +17,7 @@
   "state": "set up; building the first page release and the queue",
   "title": "🟢 ▶️ 🗺️ cl-8.services.regions@dinis (gen 1)",
   "waiting_on": [
-    {"what": "a GitHub Pages deploy workflow (pages.yml) and Pages enabled in the delivery repository; it has only the signer check", "who": "cl-8.infra, through cl-8.services.conductor and cl-8.maestro (R14: infra keeps workflows and repository settings)", "since": "2026-12-16T15:48Z"}
+    {"what": "none: Pages is on (infra gen 8); I add pages.yml myself", "who": "-", "since": "-"}
   ],
   "updated": "2026-12-16T15:48Z"
 }

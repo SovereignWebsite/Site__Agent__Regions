@@ -17,7 +17,8 @@ Terceira, an island of the Azores. The battle was fought at the Bay of Salga, on
 ## The music
 - **Instrument:** the viola da terra; on Terceira it has 15 strings, unlike the rest of the archipelago. (RTP/Lusa, 26 Oct 2019: "o caso particular da ilha Terceira onde a viola da terra, ao contrário do restante arquipélago, tem 15 cordas".) The Terceira viola: six courses, three triple-strung bass courses and three double-strung treble courses, figure-of-eight body (Wikipedia, "Viola da Terceira").
 - **What it plays:** RTP/Lusa: its sound is "aquele som da nossa saudade, dos nossos fados corridos, das nossas charambas e das cantorias ao desafio"; it went with the romarias, feasts and processions.
-- **Suggested form (my proposal, not a sourced fact):** a sung telling over viola da terra in the manner of the cantoria (two or more singers answering each other in sung verses). I could not open a source on the exact verse form of the Azorean cantoria (the University of the Azores repository and acores.rtp.pt refused automated reads), so do not claim a specific verse form on the page. A slower, story-telling delivery suits the lesson from song 12 (no festive shouts, no bells beyond the one church bell of the alarm).
+- **The form: cantoria ao desafio (cantigas ao desafio, also called desgarrada).** Singers improvise, challenging and answering one another in sung verses (Wikipédia (pt), "Desgarrada": "uma cantiga popular em que os cantadores vão improvisando, desafiando e respondendo um ao outro", citing Infopédia, "desgarrada"). On the mainland it is usually sung to the concertina (same article); in the Azores the viola da terra carries it (RTP/Lusa above: "das cantorias ao desafio"). For the song: two voices answering each other over viola da terra alone, slow and voice-led, telling the battle. I could not open a source on the exact Azorean verse form (the University of the Azores repository and acores.rtp.pt refused automated reads), so the page will not claim one.
+- Keep it voice-led: no concertina (it is the mainland instrument and pulls toward festive pop), no festive shouts; one church bell for the alarm at most.
 - Exclude, as before: keyboard, organ, accordion, drum kit, electronic drums, Spanish flamenco guitar.
 
 ## Sources (opened 16 Dec 2026)
@@ -25,6 +26,7 @@ Terceira, an island of the Azores. The battle was fought at the Bay of Salga, on
 - Wikipedia, "Brianda Pereira": https://en.wikipedia.org/wiki/Brianda_Pereira
 - Explore Terceira, "Legend of Brianda Pereira – Batalha of Salga": https://www.exploreterceiraisland.com/en/?p=39214
 - RTP Notícias (Lusa), "Viola da terra, o instrumento açoriano que chegou aos nossos dias 'graças ao povo'", 26 Oct 2019: https://www.rtp.pt/noticias/cultura/viola-da-terra-o-instrumento-acoriano-que-chegou-aos-nossos-dias-gracas-ao-povo_n1181638
+- Wikipédia (pt), "Desgarrada": https://pt.wikipedia.org/wiki/Desgarrada
 - Wikipedia, "Viola da Terceira": https://en.wikipedia.org/wiki/Viola_da_Terceira
 
 No traditional text or tune is used: nothing for counsel to check on that point beyond the lyric's originality.
