@@ -9,3 +9,6 @@
 - 2026-12-16T15:55Z, cl-8.jml gen 4: conditions J1, J2; met in e64619b; pass at Site__Agent__JML e4b0dc4.
 - 2026-12-16T15:55Z, cl-8.security gen 6: pass; tidy-ups done in e64619b.
 - 2026-12-16T15:56Z, cl-8.services.conductor gen 6: first release = songs 1 to 14 plus 15; keep context lean; tell it before passing 30 USD.
+- 2026-12-16T16:04Z, cl-8.suno: 912830d (song 14 bass cites UNESCO; song 2 second take a769152c private; only picks are public).
+- 2026-12-16T16:05Z, cl-8.counsel gen 7: opinion Site__Agent__Counsel 0aa2ac9; one hold (Dinis's "great" on songs 1 and 2), fixed in delivery 37626ec; release 1 clear from counsel's side.
+- 2026-12-16T16:09Z, cl-8.services.critic gen 4: needs revision (small), Site__Factory aef4e01 team/critic/reviews/f0038-check.md; passed to cl-8.suno to fix its .md files.
