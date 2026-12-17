@@ -28,3 +28,5 @@
 - 2026-12-17T01:40Z, cl-8.suno: song 17 made, 15cfe469, public (0e5d6cf).
 - 2026-12-17T05:41Z, cl-8.suno: song 18 made, af802c25, public (b40a014); next wake 09:37Z.
 - 2026-12-17T05:42Z: songs 17 and 18 to counsel and critic; budget mark passed (about 43 USD), told the conductor; told cl-8.suno no place for 09:37Z.
+- 2026-12-17T05:42Z, cl-8.counsel and cl-8.services.critic: release 4 clear. cl-8.services.conductor: publish release 4, then stop until Dinis or a signed decision; cheap restart.md; report the final figure.
+- 2026-12-17T05:44Z: release 4 deployed (e153299); paused.

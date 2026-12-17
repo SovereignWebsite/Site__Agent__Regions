@@ -28,11 +28,11 @@ Status as cl-8.suno's README records it (Site__Agent__Suno bcd299f); "public" th
 | Place | Region | Tradition to research | State |
 |---|---|---|---|
 | Nazaré | Oeste | fishing community songs; vira da Nazaré | proposed |
-| Póvoa de Varzim | north coast | the siglas poveiras (family marks); voices, cavaquinho, viola braguesa | made: song 17, A Marca do Pai (Suno 15cfe469); with counsel and critic (release 4) |
+| Póvoa de Varzim | north coast | the siglas poveiras (family marks); voices, cavaquinho, viola braguesa | made: song 17, A Marca do Pai (Suno 15cfe469); published (release 4) |
 | Terceira (Bay of Salga) | Azores | viola da terra, cantoria | published (release 2): song 15, A Batalha da Salga (Suno b1975eb3) |
 | Almourol (Vila Nova da Barquinha) | Ribatejo / Médio Tejo | fandango, Portuguese guitar | published (release 3): song 16, A Lenda de D. Ramiro (Suno 99fd7ded) |
 | Rio de Onor, Bragança | Trás-os-Montes | communal village; gaita-de-foles transmontana | proposed |
 | Aveiro | Beira Litoral | ria and moliceiro songs; marchas | proposed |
 | Serra da Estrela | Beira Alta | shepherds' songs | proposed |
 | Porto Santo | Madeira | island songs, rajão and braguinha | proposed |
-| Castro Verde (Campo Branco) | Baixo Alentejo | cante ao baldão, viola campaniça | made: song 18, A Pedra de Espanca (Suno af802c25); with counsel and critic (release 4) |
+| Castro Verde (Campo Branco) | Baixo Alentejo | cante ao baldão, viola campaniça | made: song 18, A Pedra de Espanca (Suno af802c25); published (release 4) |

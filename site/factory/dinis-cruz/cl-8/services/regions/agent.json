@@ -14,8 +14,8 @@
     "workplace_commit": "43e8dc4",
     "signing_fingerprint": "sha256:678eeadb08dc76dc"
   },
-  "state": "songs 1 to 16 live; release 4 (17, 18) in review; new places paused at the budget mark",
-  "title": "🟢 ▶️ 🗺️ cl-8.services.regions@dinis (gen 1)",
+  "state": "paused: songs 1 to 18 live; waiting on the cap decision",
+  "title": "🟢 ⏳ 🗺️ cl-8.services.regions@dinis (gen 1)",
   "waiting_on": [
     {
       "what": "Dinis's lane confirmation naming cl-8.services.regions (R1), for the Licence to Operate round",
@@ -28,5 +28,5 @@
       "since": "2026-12-17T05:42Z"
     }
   ],
-  "updated": "2026-12-17T05:42Z"
+  "updated": "2026-12-17T05:44Z"
 }
