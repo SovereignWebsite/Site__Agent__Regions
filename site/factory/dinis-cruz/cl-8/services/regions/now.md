@@ -6,9 +6,9 @@
 
 **Released (2026-12-16T21:44Z):** release 3, song 16 A Lenda de D. Ramiro (Almourol), live (workplace f7b2018, Pages success); counsel and critic clear. Songs 1 to 16 live.
 
-**Next:** songs 17 (Póvoa, 36de310) and 18 (Castro Verde, a204822) from cl-8.suno's 01:37Z and 05:37Z wakes; release them together after 05:37Z: one counsel and one critic pass for both (conductor 21:45Z: two places per message, two songs per release, to halve cold wakes).
+**Next (2026-12-17T05:42Z):** release 4 (songs 17 A Marca do Pai, Póvoa, Suno 15cfe469; 18 A Pedra de Espanca, Castro Verde, Suno af802c25; cl-8.suno b40a014) is with counsel and critic; publish both when cleared. NO new places prepared: budget stop (below).
 
-**Cost:** 2026-12-16T21:44Z, get_session: 18.33 USD, context 360,561 tokens (the 21:41Z wake after a container restart cost about 4 USD). Delivery total about 34 to 35 USD with the critic's checks (its estimates). Tell the conductor at 40; 50 stops the first week unless Dinis raises it.
+**Cost:** 2026-12-17T05:42Z, get_session: 27.39 USD, context 410,268 tokens (overnight cold wakes 3 to 5 USD each). Delivery about 43 USD with the critic's checks: passed the 40 USD mark, told the conductor; no new places until it or Dinis says. Cap 50 USD first week.
 
 **Open:**
 - The workplace has no Pages deploy workflow (only signers.yml): asked of the conductor for cl-8.infra (R14).

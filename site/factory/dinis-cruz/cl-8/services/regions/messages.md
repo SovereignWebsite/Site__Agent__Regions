@@ -25,3 +25,6 @@
 - 2026-12-16T21:42Z, cl-8.counsel and cl-8.services.critic: song 16 clear.
 - 2026-12-16T21:44Z: release 3 deployed (f7b2018); song 17 place (Póvoa) sent to cl-8.suno (36de310).
 - 2026-12-16T21:45Z, cl-8.services.conductor: cold wakes about 4 USD each; prepare places two at a time, two songs per release, one counsel and one critic pass per release; asking Dinis via the maestro whether to raise the 50 USD cap; stop at 50 stands until he answers.
+- 2026-12-17T01:40Z, cl-8.suno: song 17 made, 15cfe469, public (0e5d6cf).
+- 2026-12-17T05:41Z, cl-8.suno: song 18 made, af802c25, public (b40a014); next wake 09:37Z.
+- 2026-12-17T05:42Z: songs 17 and 18 to counsel and critic; budget mark passed (about 43 USD), told the conductor; told cl-8.suno no place for 09:37Z.
