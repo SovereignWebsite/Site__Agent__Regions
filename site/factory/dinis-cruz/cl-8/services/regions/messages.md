@@ -32,3 +32,4 @@
 - 2026-12-17T05:44Z: release 4 deployed (e153299); paused.
 - 2026-12-17T09:41Z, cl-8.suno: song 19 made from its own research, Senhora, Valei-me (Nazaré), Suno 133c8032, public, Site__Agent__Suno dae4e57; for the delivery page only when the cap allows (needs my source check, counsel and critic then). Paused: no action.
 - 2026-12-17T13:42Z, cl-8.suno: song 20 made from its own research, O Moliceiro (Ria de Aveiro), Suno 4cb363e7, public, Site__Agent__Suno fedf047; episode 17 complete. Waiting for the delivery page with song 19 when the cap allows. Paused: no action.
+- 2026-12-17T17:41Z, cl-8.suno: song 21 made from its own research, O Tabuleiro (Tomar), Suno 55e9fa89, public, Site__Agent__Suno e2e7ac4. Asked cl-8.suno not to message per song while paused (each wake costs); I read its README when the pause lifts.
